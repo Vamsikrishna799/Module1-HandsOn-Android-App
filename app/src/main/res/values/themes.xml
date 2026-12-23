@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Module1handson1" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:statusBarColor">#070714</item>
+        <item name="android:navigationBarColor">#070714</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.Module1Handson1" parent="Theme.Module1handson1" />
+</resources>

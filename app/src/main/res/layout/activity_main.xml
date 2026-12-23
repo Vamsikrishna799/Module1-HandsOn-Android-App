@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_screen" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <!-- Hero card -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/bg_hero" android:orientation="vertical" android:padding="24dp">
+            <TextView android:layout_width="64dp" android:layout_height="64dp" android:background="@drawable/bg_logo"
+                android:gravity="center" android:text="M1" android:textColor="#6D28D9"
+                android:textSize="24sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="18dp" android:text="MODULE 1" android:textColor="#FFFFFF"
+                android:textSize="34sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Hands-On  •  Custom UI Library" android:textColor="#E0F2FE" android:textSize="17sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:background="@drawable/bg_pill"
+                android:paddingHorizontal="14dp" android:paddingVertical="7dp" android:text="KOTLIN  +  XML"
+                android:textColor="#FFFFFF" android:textSize="12sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Stats -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:orientation="horizontal">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_margin="5dp" android:background="@drawable/bg_card" android:gravity="center"
+                android:orientation="vertical" android:padding="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4"
+                    android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Buttons"
+                    android:textColor="#9BA0C7" android:textSize="12sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_margin="5dp" android:background="@drawable/bg_card" android:gravity="center"
+                android:orientation="vertical" android:padding="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3"
+                    android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Inputs"
+                    android:textColor="#9BA0C7" android:textSize="12sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_margin="5dp" android:background="@drawable/bg_card" android:gravity="center"
+                android:orientation="vertical" android:padding="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1"
+                    android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Screen"
+                    android:textColor="#9BA0C7" android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Button playground -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26dp"
+            android:text="BUTTON PLAYGROUND" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Tap a button and watch the counter" android:textColor="#9BA0C7" android:textSize="14sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:orientation="horizontal">
+            <Button android:id="@+id/btnViolet" android:layout_width="0dp" android:layout_height="64dp"
+                android:layout_weight="1" android:layout_margin="6dp" android:background="@drawable/bg_btn_violet"
+                android:backgroundTint="@null" android:stateListAnimator="@null" android:text="Violet Primary"
+                android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" android:textAllCaps="false" />
+            <Button android:id="@+id/btnEmerald" android:layout_width="0dp" android:layout_height="64dp"
+                android:layout_weight="1" android:layout_margin="6dp" android:background="@drawable/bg_btn_emerald"
+                android:backgroundTint="@null" android:stateListAnimator="@null" android:text="Emerald Success"
+                android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" android:textAllCaps="false" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btnPink" android:layout_width="0dp" android:layout_height="64dp"
+                android:layout_weight="1" android:layout_margin="6dp" android:background="@drawable/bg_btn_pink"
+                android:backgroundTint="@null" android:stateListAnimator="@null" android:text="Pink Creative"
+                android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" android:textAllCaps="false" />
+            <Button android:id="@+id/btnTeal" android:layout_width="0dp" android:layout_height="64dp"
+                android:layout_weight="1" android:layout_margin="6dp" android:background="@drawable/bg_btn_teal"
+                android:backgroundTint="@null" android:stateListAnimator="@null" android:text="Teal Fresh"
+                android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" android:textAllCaps="false" />
+        </LinearLayout>
+        <TextView android:id="@+id/tvTapCount" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:gravity="center" android:text="Button taps: 0"
+            android:textColor="#A5F3FC" android:textSize="16sp" android:textStyle="bold" />
+
+        <!-- Smart inputs -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp"
+            android:text="SMART INPUT FIELDS" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card" android:orientation="vertical" android:padding="18dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+                android:text="FULL NAME" android:textColor="#C7C9E8" android:textSize="13sp" android:textStyle="bold" />
+            <EditText android:id="@+id/etName" android:layout_width="match_parent" android:layout_height="58dp"
+                android:layout_marginTop="6dp" android:background="@drawable/bg_input" android:hint="Enter your name"
+                android:inputType="textPersonName" android:paddingHorizontal="16dp" android:textColor="#FFFFFF"
+                android:textColorHint="#7C80A6" android:textSize="16sp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+                android:text="EMAIL" android:textColor="#C7C9E8" android:textSize="13sp" android:textStyle="bold" />
+            <EditText android:id="@+id/etEmail" android:layout_width="match_parent" android:layout_height="58dp"
+                android:layout_marginTop="6dp" android:background="@drawable/bg_input" android:hint="you@example.com"
+                android:inputType="textEmailAddress" android:paddingHorizontal="16dp" android:textColor="#FFFFFF"
+                android:textColorHint="#7C80A6" android:textSize="16sp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+                android:text="PHONE" android:textColor="#C7C9E8" android:textSize="13sp" android:textStyle="bold" />
+            <EditText android:id="@+id/etPhone" android:layout_width="match_parent" android:layout_height="58dp"
+                android:layout_marginTop="6dp" android:background="@drawable/bg_input" android:hint="10-digit mobile number"
+                android:inputType="phone" android:paddingHorizontal="16dp" android:textColor="#FFFFFF"
+                android:textColorHint="#7C80A6" android:textSize="16sp" />
+            <Button android:id="@+id/btnValidate" android:layout_width="match_parent" android:layout_height="60dp"
+                android:layout_marginTop="22dp" android:background="@drawable/bg_btn_violet" android:backgroundTint="@null"
+                android:stateListAnimator="@null" android:text="VALIDATE DETAILS" android:textColor="#FFFFFF"
+                android:textSize="16sp" android:textStyle="bold" />
+            <Button android:id="@+id/btnClear" android:layout_width="match_parent" android:layout_height="56dp"
+                android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:backgroundTint="@null"
+                android:stateListAnimator="@null" android:text="CLEAR ALL FIELDS" android:textColor="#C7C9E8"
+                android:textSize="15sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/tvResult" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:background="@drawable/bg_result" android:lineSpacingMultiplier="1.3"
+            android:padding="18dp" android:text="Your result will appear here" android:textColor="#D1FAE5" android:textSize="16sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp"
+            android:gravity="center" android:text="Designed with XML layouts  •  Module 1 Hands-On"
+            android:textColor="#6E739C" android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
